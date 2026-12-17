@@ -2,7 +2,7 @@
 
 Praktikum Git Branching dan Kolaborasi Tim.
 
-Deskripsi proyek: Repositori dokumentasi praktikum Git Branching dan Kolaborasi Tim.
+Deskripsi proyek: Aplikasi inventaris sederhana.
 
 ## Tujuan Proyek
 
