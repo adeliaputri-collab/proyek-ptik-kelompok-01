@@ -2,7 +2,7 @@
 
 Praktikum Git Branching dan Kolaborasi Tim.
 
-Deskripsi proyek: Aplikasi inventaris sederhana.
+Deskripsi proyek: Sistem dokumentasi praktikum PTIK.
 
 ## Tujuan Proyek
 
